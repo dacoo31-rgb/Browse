@@ -1,0 +1,9 @@
+{
+  "name": "mini-browser",
+  "version": "1.0.0",
+  "description": "A small tabbed web browser built on Chromium with Electron",
+  "main": "main.js",
+  "scripts": { "start": "electron ." },
+  "devDependencies": { "electron": "^45.6.1" },
+  "license": "MIT"
+}
